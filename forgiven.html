@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You Lavi ❤️</title>
+<link rel="stylesheet" href="forgiven.css">
+</head>
+<body>
+
+<audio autoplay loop>
+  <source src="romantic.mp3" type="audio/mp3">
+</audio>
+
+<canvas id="fireworks"></canvas>
+<div class="petals"></div>
+
+<div class="content">
+  <h1 class="name">Lavi 💖</h1>
+  <p class="msg">Thank you for forgiving me 🥰<br>You are very special to me 💕</p>
+
+  <img src="cartoon.gif" class="cartoon">
+
+  <button class="share" onclick="shareWhatsApp()">Share on WhatsApp 💚</button>
+</div>
+
+<script src="fireworks.js"></script>
+<script>
+function shareWhatsApp() {
+  const text = encodeURIComponent(
+    "Lavi 💖 I made something special for you 🥺🌹\nOpen this 👉 "
+  );
+  const url = encodeURIComponent(window.location.href);
+  window.open(`https://wa.me/?text=${text + url}`, "_blank");
+}
+</script>
+
+</body>
+</html>
